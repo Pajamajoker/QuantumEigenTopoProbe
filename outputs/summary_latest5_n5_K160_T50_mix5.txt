@@ -1,0 +1,39 @@
+=== MaxCut Digitized-QAA Summary ===
+tag: latest5_n5_K160_T50_mix5
+n: 5  |E|: 6
+
+[bruteforce]
+C* = 5
+degeneracy = 2
+opt: 01010
+opt: 10101
+
+[histogram top]
+10101   count=5051   lsb0=10101   cut=5
+01010   count=4940   lsb0=01010   cut=5
+10100   count=3   lsb0=00101   cut=4
+11101   count=2   lsb0=10111   cut=4
+01011   count=2   lsb0=11010   cut=4
+01001   count=1   lsb0=10010   cut=4
+00101   count=1   lsb0=10100   cut=3
+
+Success probability on optimal set = 0.999100
+
+[spectral]
+track mode = overlap
+min Δθ_min over s = 1e-12
+median Δθ_min     = 0.013815435804
+max Δθ_min        = 0.0735637056343
+median( median overlap per step ) = 0.811547
+
+[monodromy / band permutation]
+Permutation is computed as: phase-rank at s≈0 -> phase-rank at s=1 (tracked bands)
+perm_rank (len=keep):
+13 6 8 7 11 2 1 4 9 10 15 0 12 5 3 14
+cycle decomposition:
+  (0 13 5 2 8 9 10 15 14 3 7 4 11)
+  (1 6)
+  (12)
+nontrivial cycles count = 2
+
+=== end ===
